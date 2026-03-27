@@ -1,0 +1,186 @@
+{
+  "naive_bayes": {
+    "name": "Naive Bayes (Multinomial)",
+    "accuracy": 1.0,
+    "f1_macro": 1.0,
+    "per_class_f1": {
+      "negative": 1.0,
+      "neutral": 1.0,
+      "positive": 1.0
+    },
+    "confusion_matrix": [
+      [
+        52,
+        0,
+        0
+      ],
+      [
+        0,
+        372,
+        0
+      ],
+      [
+        0,
+        0,
+        160
+      ]
+    ],
+    "cv_accuracy": 1.0
+  },
+  "svm": {
+    "name": "SVM (Linear Kernel)",
+    "accuracy": 1.0,
+    "f1_macro": 1.0,
+    "per_class_f1": {
+      "negative": 1.0,
+      "neutral": 1.0,
+      "positive": 1.0
+    },
+    "confusion_matrix": [
+      [
+        52,
+        0,
+        0
+      ],
+      [
+        0,
+        372,
+        0
+      ],
+      [
+        0,
+        0,
+        160
+      ]
+    ],
+    "cv_accuracy": 1.0
+  },
+  "top_features": {
+    "negative": [
+      {
+        "feature": "right frustrat",
+        "score": -3.2467927791538096
+      },
+      {
+        "feature": "right",
+        "score": -3.2467927791538096
+      },
+      {
+        "feature": "broken right",
+        "score": -3.2467927791538096
+      },
+      {
+        "feature": "broken",
+        "score": -3.2467927791538096
+      },
+      {
+        "feature": "frustrat",
+        "score": -3.2467927791538096
+      },
+      {
+        "feature": "serious",
+        "score": -3.2467927791538096
+      },
+      {
+        "feature": "serious broken",
+        "score": -3.2467927791538096
+      },
+      {
+        "feature": "product",
+        "score": -3.2774274672191352
+      },
+      {
+        "feature": "crash",
+        "score": -3.2774274672191352
+      },
+      {
+        "feature": "crash fix",
+        "score": -3.2774274672191352
+      }
+    ],
+    "neutral": [
+      {
+        "feature": "updat",
+        "score": -4.315898236912359
+      },
+      {
+        "feature": "ngl",
+        "score": -4.570564320104724
+      },
+      {
+        "feature": "fyi",
+        "score": -4.580882697083576
+      },
+      {
+        "feature": "lol",
+        "score": -4.5964162569803575
+      },
+      {
+        "feature": "new",
+        "score": -4.616451298747875
+      },
+      {
+        "feature": "imo",
+        "score": -4.625658526102617
+      },
+      {
+        "feature": "tbh",
+        "score": -4.627787433493624
+      },
+      {
+        "feature": "work",
+        "score": -4.642111203246713
+      },
+      {
+        "feature": "trend",
+        "score": -4.722947599959451
+      },
+      {
+        "feature": "huge fan",
+        "score": -4.783740073930366
+      }
+    ],
+    "positive": [
+      {
+        "feature": "great",
+        "score": -3.7826051533841936
+      },
+      {
+        "feature": "recommend",
+        "score": -3.794776841838184
+      },
+      {
+        "feature": "today",
+        "score": -3.993443599657676
+      },
+      {
+        "feature": "great day",
+        "score": -4.1696342204958885
+      },
+      {
+        "feature": "day learn",
+        "score": -4.1696342204958885
+      },
+      {
+        "feature": "today great",
+        "score": -4.1696342204958885
+      },
+      {
+        "feature": "learn",
+        "score": -4.1696342204958885
+      },
+      {
+        "feature": "game high",
+        "score": -4.241380522256004
+      },
+      {
+        "feature": "high",
+        "score": -4.241380522256004
+      },
+      {
+        "feature": "chang",
+        "score": -4.241380522256004
+      }
+    ]
+  }
+}

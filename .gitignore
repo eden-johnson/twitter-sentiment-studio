@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments and local package dirs
+.venv/
+venv/
+env/
+.deps/
+
+# Local environment files
+.env
+
+# Streamlit caches
+.streamlit/secrets.toml
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime logs and temp output
+*.log
+app.out
+app.err
+dashboard.out
+dashboard.err
+
+# Notebook checkpoints
+.ipynb_checkpoints/

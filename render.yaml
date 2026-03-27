@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: twitter-sentiment-studio
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python launch_dashboard.py
+    autoDeploy: true
