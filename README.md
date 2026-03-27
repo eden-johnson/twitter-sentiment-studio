@@ -37,6 +37,29 @@ Open:
 - `data/` - processed dataset
 - `visualizations/` - generated static visuals
 
+## Prepare For GitHub
+
+From `C:\twitter_sentiment`:
+
+```bash
+git init
+git branch -M main
+git add .
+git commit -m "Initial commit"
+```
+
+Then create an empty GitHub repository and connect it:
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/twitter-sentiment-studio.git
+git push -u origin main
+```
+
+Important:
+- Do not create a second README on GitHub when creating the repo.
+- Keep `models/`, `data/`, and `visualizations/` in the repository if you want the deployed app to work immediately.
+- Local-only folders such as `.deps/` and `.venv/` are already ignored by `.gitignore`.
+
 ## Deploy
 
 ### Option 1: Streamlit Community Cloud
@@ -57,18 +80,26 @@ Notes:
 
 Best if you want a more general hosted web service.
 
-This repo already includes `render.yaml`.
+This repo already includes `render.yaml`, `.streamlit/config.toml`, and `runtime.txt`.
 
 1. Push this project to GitHub.
-2. In Render, create a new Web Service from the repo.
-3. Render should auto-detect:
+2. Sign in to Render.
+3. Click `New +`.
+4. Choose `Web Service`.
+5. Connect your GitHub account if needed.
+6. Select the `twitter-sentiment-studio` repository.
+7. Render should detect the service from `render.yaml`.
+8. Confirm these values:
    - Build command: `pip install -r requirements.txt`
    - Start command: `python launch_dashboard.py`
-4. Deploy.
+9. Click `Create Web Service`.
+10. Wait for the build and deploy to finish.
+11. Open the Render URL generated for your app.
 
 Notes:
 - `launch_dashboard.py` reads the platform `PORT` automatically.
 - `runtime.txt` pins Python `3.11.9` for more predictable cloud builds.
+- If the deploy fails, check the Render logs first for missing model files or install errors.
 
 ## Rebuild Models
 
